@@ -143,5 +143,11 @@ Changing `.env` requires a **full backend restart** — `--reload` only watches 
 - `llama3.1` is an 8B model — it handles clear-cut tickets well, but its `reasoning` text is
   unreliable on ambiguous ones and can cite justifications not present in the ticket. Swapping in
   a hosted model is a two-line change in `backend/agent.py` plus the matching package.
+  
+<img width="1464" height="767" alt="Screenshot 2026-08-01 at 8 42 32 PM" src="https://github.com/user-attachments/assets/c09ef8d7-f436-43f7-bc63-4395247f219d" />
+
+<img width="1463" height="811" alt="Screenshot 2026-08-01 at 8 43 57 PM" src="https://github.com/user-attachments/assets/efd64159-1fa6-4ee0-9d1f-69e49ca02ce3" />
+
+
 
 See `EXPLANATION.md` for a line-by-line explanation of how it all works.
