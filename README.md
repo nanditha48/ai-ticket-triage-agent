@@ -146,6 +146,8 @@ Changing `.env` requires a **full backend restart** — `--reload` only watches 
   
 <img width="1464" height="767" alt="Screenshot 2026-08-01 at 8 42 32 PM" src="https://github.com/user-attachments/assets/c09ef8d7-f436-43f7-bc63-4395247f219d" />
 
+
+
 <img width="1463" height="811" alt="Screenshot 2026-08-01 at 8 43 57 PM" src="https://github.com/user-attachments/assets/efd64159-1fa6-4ee0-9d1f-69e49ca02ce3" />
 
 
